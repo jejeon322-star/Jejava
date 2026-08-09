@@ -7,7 +7,7 @@ import java.io.FileInputStream;
 이러한 상황에서도 동일하게 java Solution 명령으로 프로그램을 수행해볼 수 있습니다.
 */
 public class Q2068
-{
+{//최대값 구하기
 public static void main(String args[]) 
 {
 /*
