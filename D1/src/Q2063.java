@@ -2,7 +2,7 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
-class Q2063_3
+class Q2063
 
 {
 	public static void main(String args[]) 
@@ -24,34 +24,30 @@ class Q2063_3
 			/// int min=0;선언
 			/// >>>>for문 돌려서 배열이 min보다 작으면 arr[j]=arr[i]를 넣자
 			/// min을 충분히 큰수로 해야되는데 배열값중에 제일 큰걸 대입할수있나?
-			/// 배열의원소를 서로 크기비교해서 버블정렬 하듯이.. 어떻게하는건지모루게성 ㅠㅠ
 			/// 
 			/// 3. 그리고 거기에서 N/2+1번째 배열을 출력
 			
-			int N = sc.nextInt();
+			int N = sc.nextInt();    //배열의 크기를 입력받음
 						
-			int[] arr1 = new int[N];
-			int min = 0;
+			int[] arr1 = new int[N];   //입력한 크기만큼의 배열이 생성됨
+			int min = 0;				//변수를선언함
 					
 			for (int i = 0; i<N; i++) {
-				arr1[i] = sc.nextInt();
+				arr1[i] = sc.nextInt();   
+				//입력받은 배열의 크기만큼 for문 돌면서 배열 원소를 입력받음(0부터N미만이면 N개입력되는거맞지않나??)
 			}
-			//배열입력받음
-			System.out.println(Arrays.toString(arr1));
 			
-			int[] arr2 = new int [N];
-			for(int j = 0; j<N; j++) {
-				if(arr1[j] < arr1[j+1]) {
-					min = arr1[j];
-				}
-				arr2[j] = min;
-			}
-			//arr2 배열이 크기순서대로 정렬됨
+//			System.out.println(Arrays.toString(arr1)); //배열을 출력함*여기까지됨!!
 			
-//			System.out.println(arr2);
+			//이제 배열원소를 크기순으로 정렬할거임 (sort 메서드사용??)
+			Arrays.sort(arr1);
+//			System.out.println(Arrays.toString(arr1)); 	//여기까지됨
 			
-			int ans = N/2+1;
-			System.out.println(arr2[ans]);
+	
+			
+			
+			int ans = N/2; // 0열부터 시작이라서 그냥 N/2해도 중앙값이될듯
+			System.out.println(arr1[ans]);
 			
 			
 			
